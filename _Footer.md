@@ -1,0 +1,1 @@
+[LinkedIn](https://github.com/TJ0/Projekty/wiki)
